@@ -13,12 +13,6 @@ An enthusiastic and dedicated Cyber Security engineer focused on **fail-closed s
 
 ## 🛠️ Technical Skill Matrix
 
-| Category | Technologies & Frameworks |
-| :--- | :--- |
-| **Core Security** | ![Penetration Testing](https://img.shields.io/badge/Penetration_Testing-000000?style=for-the-badge&logo=kali-linux&logoColor=white) ![CDR](https://img.shields.io/badge/CDR_%26_Air--Gap-DC2626?style=for-the-badge) ![Digital Forensics](https://img.shields.io/badge/Digital_Forensics-20232A?style=for-the-badge) ![Network Defense](https://img.shields.io/badge/Network_Defense-0A84FF?style=for-the-badge) |
-| **Languages & Tooling** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Shell_Scripting-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Ed25519](https://img.shields.io/badge/Ed25519_%26_YARA-10B981?style=for-the-badge) |
-| **Automation & Cloud** | ![UiPath](https://img.shields.io/badge/UiPath_RPA-FA4616?style=for-the-badge&logo=uipath&logoColor=white) ![Azure AI](https://img.shields.io/badge/Azure_AI-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white) |
-
 * **Core Security Domains:** Fail-Closed Architecture, Content Disarm & Reconstruction (CDR), Threat Detection, Network Defense, MITRE ATT&CK Auditing
 * **Languages & Automation:** Python (Security Tooling & CLI), Scripting Engine Architecture, RPA (UiPath Automation), Pytest
 * **Methodologies & Compliance:** Secure Software Lifecycles, Data Protection Compliance (DPDPA), Technical Project Analysis, Scientific Writing & Presentation
